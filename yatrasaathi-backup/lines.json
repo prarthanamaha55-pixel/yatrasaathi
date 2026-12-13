@@ -1,0 +1,5 @@
+[
+  { "name": "🚌 Bus 101", "first": "05:30", "last": "22:30", "every": 15 },
+  { "name": "🚌 Bus 202", "first": "06:00", "last": "21:00", "every": 25 },
+  { "name": "🚆 Metro", "first": "05:00", "last": "23:00", "every": 8 }
+]

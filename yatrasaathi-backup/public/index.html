@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YatraSaathi</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>🚌 YatraSaathi</strong>
+    <div class="tools">
+      <select id="lang" aria-label="Language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="ta">தமிழ்</option>
+      </select>
+      <button id="size" aria-label="Change text size">A+</button>
+      <button id="theme" aria-label="Light or dark mode">🌓</button>
+    </div>
+  </header>
+  <main>
+    <h1 data-t="title">Where do you want to go?</h1>
+    <form id="search">
+      <label for="from" data-t="from">From</label>
+      <input id="from" required>
+      <button type="button" id="locate" data-t="locate">Use my location</button>
+      <label for="to" data-t="to">To</label>
+      <input id="to" required>
+      <button class="primary" data-t="find">Find routes</button>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="tips" aria-live="polite"></section>
+    <div id="map"></div>
+    <section id="timings"></section>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="script.js"></script>
+  <script src="map.js"></script>
+  <script src="timings.js"></script>
+  <script src="suggest.js"></script>
+  <script src="help.js"></script>
+  <script src="nearby.js"></script>
+</body>
+</html>
